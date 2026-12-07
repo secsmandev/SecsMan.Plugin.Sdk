@@ -1,0 +1,1 @@
+# SecsMan.Plugin.Sdk
